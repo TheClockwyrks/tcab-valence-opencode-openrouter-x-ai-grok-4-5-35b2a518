@@ -1,0 +1,84 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 64,
+    "height": 64
+  },
+  "durationMs": 600,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "main",
+      "shape": "disc",
+      "position": [
+        32.0,
+        32.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 4.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 28,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 400.0,
+      "lifetimeSpread": 100.0,
+      "speed": 80.0,
+      "speedSpread": 35.0,
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "coneAngle": 360.0,
+      "forces": {
+        "drag": 1.8,
+        "radial": 70.0,
+        "turbulence": {
+          "amplitude": 0.4,
+          "scale": 0.05
+        }
+      },
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 2.0,
+          "to": 0.15
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 1.0,
+          "to": 0.0
+        },
+        "colorGradient": [
+          {
+            "color": "#c7e14a",
+            "at": 0.0
+          },
+          {
+            "color": "#ffcf4a",
+            "at": 0.3
+          },
+          {
+            "color": "#ff5470",
+            "at": 0.7
+          },
+          {
+            "color": "#a45cff",
+            "at": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "forces": {},
+  "subEmitters": []
+}
